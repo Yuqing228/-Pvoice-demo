@@ -1,0 +1,7 @@
+在 Xcode 新建 iOS App，Interface 选择 SwiftUI，Language 选择 Swift。
+Deployment Target 选择 iOS 17 或更新版本。Swift Language Version 使用 Swift 5。
+替换项目中的 ContentView.swift，并将机器人图片集添加到 Assets.xcassets。
+在 Target → Info 添加：
+Privacy - Microphone Usage Description (NSMicrophoneUsageDescription)：用于按住说话。
+Privacy - Speech Recognition Usage Description (NSSpeechRecognitionUsageDescription)：用于将语音转为对话文字。
+通过 iPhone 真机运行。系统语音识别服务可用性会影响转写。
